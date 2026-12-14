@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rise of Edge Computing | TechPulse</title>
+    <style>
+        /* Reset and Base Typography */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.75;
+            color: #2d3748;
+            background-color: #f7fafc;
+        }
+
+        /* 1. Sticky Website Header */
+        header.site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: #1a202c;
+            color: #ffffff;
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: #38b2ac;
+        }
+
+        .logo span {
+            color: #ffffff;
+        }
+
+        nav.nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        nav.nav-links a:hover {
+            color: #38b2ac;
+        }
+
+        /* Main Article Layout Container */
+        .page-container {
+            max-width: 860px;
+            margin: 2.5rem auto;
+            background-color: #ffffff;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 2 & 3. Article Header, Subtitle, and Metadata */
+        .article-header {
+            border-bottom: 2px solid #edf2f7;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .category-tag {
+            display: inline-block;
+            background-color: #e6fffa;
+            color: #2c7a7b;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.3rem 0.75rem;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+        }
+
+        .article-title {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            color: #1a202c;
+            margin-bottom: 0.75rem;
+        }
+
+        .article-subtitle {
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: #4a5568;
+            margin-bottom: 1.25rem;
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+            color: #718096;
+        }
+
+        .author-name {
+            font-weight: 700;
+            color: #2d3748;
+            margin-right: 0.5rem;
+        }
+
+        /* 4 & 6. Image Containers and Responsive Image Styling */
+        .featured-image-container {
+            width: 100%;
+            margin-bottom: 2.5rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .inline-image-container {
+            width: 100%;
+            margin: 2rem 0;
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .featured-image-container img,
+        .inline-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .featured-image-container img {
+            max-height: 440px;
+        }
+
+        .inline-image-container img {
+            max-height: 360px;
+        }
+
+        .image-caption {
+            padding: 0.75rem 1rem;
+            font-size: 0.85rem;
+            color: #4a5568;
+            background-color: #edf2f7;
+            text-align: center;
+            font-style: italic;
+        }
+
+        /* 5. Article Content Typography & Structure */
+        .article-body h2 {
+            font-size: 1.75rem;
+            color: #1a202c;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #38b2ac;
+            padding-left: 0.75rem;
+        }
+
+        .article-body h3 {
+            font-size: 1.3rem;
+            color: #2d3748;
+            margin-top: 1.75rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .article-body p {
+            margin-bottom: 1.25rem;
+            font-size: 1.05rem;
+        }
+
+        /* Highlight Callout Box */
+        .callout-box {
+            background-color: #ebf8ff;
+            border-left: 4px solid #3182ce;
+            padding: 1.25rem 1.5rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .callout-box strong {
+            color: #2b6cb0;
+            display: block;
+            margin-bottom: 0.35rem;
+        }
+
+        /* 7. Conclusion Container */
+        .conclusion-container {
+            margin-top: 3rem;
+            padding: 2rem;
+            background-color: #f7fafc;
+            border-top: 3px solid #38b2ac;
+            border-radius: 8px;
+        }
+
+        .conclusion-container h2 {
+            margin-top: 0;
+            border-left: none;
+            padding-left: 0;
+            color: #1a202c;
+        }
+
+        /* Footer */
+        footer.site-footer {
+            text-align: center;
+            padding: 2rem;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .page-container {
+                margin: 1rem;
+                padding: 1.5rem;
+            }
+
+            .article-title {
+                font-size: 1.9rem;
+            }
+
+            header.site-header {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            nav.nav-links a {
+                margin: 0 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. STICKY WEBSITE HEADER -->
+    <header class="site-header">
+        <div class="logo">ROBERT<span>SATO</span></div>
+        <nav class="nav-links">
+            <a href="#introduction">Overview</a>
+            <a href="#how-it-works">Architecture</a>
+            <a href="#applications">Applications</a>
+            <a href="#conclusion">Conclusion</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+
+        <!-- 2 & 3. ARTICLE TITLE, SUBTITLE, AUTHOR & DATE -->
+        <div class="article-header">
+            <h1 class="article-title">The Rise of Edge Computing: <br> Why the Future of Data Lives Closer to You</h1>
+            <p class="article-subtitle">How bringing processing power out of centralized data centers and onto local devices is eliminating latency and transforming modern technology.</p>
+            <div class="article-meta">
+                <span>By <span class="author-name">Robert Sato</span> | Published on December 12, 2026</span>
+            </div>
+        </div>
+
+        <div class="featured-image-container">
+            <img src="images (9).jpeg" alt="Modern server">
+            <div class="image-caption">Centralized cloud data centers are increasingly partnering with local edge nodes to handle global data traffic.</div>
+        </div>
+
+        <!-- 5. COMPLETE ARTICLE BODY -->
+        <article class="article-body">
+
+            <section id="introduction">
+                <h2>The Limits of Traditional Cloud Computing</h2>
+                <p>For the past decade, cloud computing has been the backbone of the digital world. Whenever you stream a movie, back up photos, or query a database, your device sends data across the internet to massive, centralized server farms—often located hundreds or thousands of miles away. While this model revolutionized software scalability and lowered IT costs, it relies on a critical assumption: that data can afford the round-trip travel time.</p>
+                
+                <p>Today, billions of Internet of Things (IoT) sensors, autonomous vehicles, and smart cameras generate staggering amounts of raw data every second. Sending every single byte to a distant cloud server creates network congestion, drives up bandwidth expenses, and introduces <strong>latency</strong>—the delay between sending a request and receiving a response. In applications where milliseconds matter, waiting on the cloud is no longer practical.</p>
+            </section>
+
+            <section id="how-it-works">
+                <h2>What Is Edge Computing and How Does It Work?</h2>
+                <p>Edge computing flips the centralized cloud model on its head. Instead of shipping all raw data to a distant server for analysis, edge computing processes data directly on the device generating it—or on a local server situated nearby at the "edge" of the network.</p>
+
+                <!-- 6. ADDITIONAL IMAGE IN STYLED DIV CONTAINER -->
+                <div class="inline-image-container">
+                    <img src="https://unsplash.com" alt="Close-up of a microprocessor and circuit board pathways">
+                    <div class="image-caption">Dedicated AI chips allow smartphones, routers, and factory sensors to process complex algorithms locally.</div>
+                </div>
+
+                <h3>The Three-Tier Architecture</h3>
+                <p>Modern edge ecosystems typically operate across three coordinated layers rather than replacing the cloud entirely:</p>
+  </html>   
